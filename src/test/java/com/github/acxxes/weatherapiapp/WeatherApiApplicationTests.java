@@ -1,10 +1,10 @@
-package com.example.demo;
+package com.github.acxxes.weatherapiapp;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class DemoApplicationTests {
+class WeatherApiApplicationTests {
 
 	@Test
 	void contextLoads() {
