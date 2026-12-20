@@ -1,5 +1,6 @@
 package com.github.acxxes.weatherapiapp.dto;
 
 // what my API returns
-public class WeatherResponse {
+public record WeatherResponse(String city) {
+
 }
