@@ -8,6 +8,6 @@ import org.springframework.stereotype.Service;
 public class WeatherService {
 
     public WeatherResponse findByCity(String city) {
-        return new WeatherResponse(city);
+        return new WeatherResponse(city, 24.4, "Cloudy Weather", "Berlin ist: Lass los");
     }
 }
