@@ -64,39 +64,39 @@
             <scope>test</scope>
         </dependency>
 
-        <dependency>
-            <!-- Redis client + Spring's Redis support (StringRedisTemplate, the Redis cache manager).
-            so the app can store and read weather data in Redis.
-            -->
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-data-redis</artifactId>
-        </dependency>
+<!--        <dependency>-->
+<!--            &lt;!&ndash; Redis client + Spring's Redis support (StringRedisTemplate, the Redis cache manager).-->
+<!--            so the app can store and read weather data in Redis.-->
+<!--            &ndash;&gt;-->
+<!--            <groupId>org.springframework.boot</groupId>-->
+<!--            <artifactId>spring-boot-starter-data-redis</artifactId>-->
+<!--        </dependency>-->
 
-        <dependency>
-            <!-- Cache annotations
-            Enables Spring's cache abstraction (@EnableCaching, @Cacheable),
-            so we can cache a method's result with an annotation instead of writing the get/set logic.-->
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-cache</artifactId>
-        </dependency>
+<!--        <dependency>-->
+<!--            &lt;!&ndash; Cache annotations-->
+<!--            Enables Spring's cache abstraction (@EnableCaching, @Cacheable),-->
+<!--            so we can cache a method's result with an annotation instead of writing the get/set logic.&ndash;&gt;-->
+<!--            <groupId>org.springframework.boot</groupId>-->
+<!--            <artifactId>spring-boot-starter-cache</artifactId>-->
+<!--        </dependency>-->
 
-        <dependency>
-            <!-- auto-start of Redis
-            Spring Boot reads the compose.yaml(WIP), starts the Redis container and connects it automatically.
-            Saves us from starting Docker by hand and configuring the connection manually. -->
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-docker-compose</artifactId>
-        </dependency>
+<!--        <dependency>-->
+<!--            &lt;!&ndash; auto-start of Redis-->
+<!--            Spring Boot reads the compose.yaml(WIP), starts the Redis container and connects it automatically.-->
+<!--            Saves us from starting Docker by hand and configuring the connection manually. &ndash;&gt;-->
+<!--            <groupId>org.springframework.boot</groupId>-->
+<!--            <artifactId>spring-boot-docker-compose</artifactId>-->
+<!--        </dependency>-->
 
-        <!-- Bucket4j token-bucket core rate-limiting library (Java 17+)
-        A library that implements the token-bucket algorithm, so we don't have to write the  counting and
-        refill logic manually. It gets plugged into the RateLimitInterceptor to decide whether each request
-        is allowed or gets a 429. -->
-        <dependency>
-            <groupId>com.bucket4j</groupId>
-            <artifactId>bucket4j_jdk17-core</artifactId>
-            <version>8.23.0</version>
-        </dependency>
+<!--        &lt;!&ndash; Bucket4j token-bucket core rate-limiting library (Java 17+)-->
+<!--        A library that implements the token-bucket algorithm, so we don't have to write the  counting and-->
+<!--        refill logic manually. It gets plugged into the RateLimitInterceptor to decide whether each request-->
+<!--        is allowed or gets a 429. &ndash;&gt;-->
+<!--        <dependency>-->
+<!--            <groupId>com.bucket4j</groupId>-->
+<!--            <artifactId>bucket4j_jdk17-core</artifactId>-->
+<!--            <version>8.23.0</version>-->
+<!--        </dependency>-->
     </dependencies>
 
     <build>
